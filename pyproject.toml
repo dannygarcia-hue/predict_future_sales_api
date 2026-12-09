@@ -1,0 +1,16 @@
+[tool.ruff]
+# PEP 8: el enunciado del Proyecto #3 fija 79 caracteres (inciso 3.b).
+line-length = 79
+src = ["app"]
+include = ["pyproject.toml", "app/**/*.py", "tests/**/*.py"]
+
+[tool.ruff.lint]
+extend-select = ["I", "B", "BLE", "UP", "RUF"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app"]
+force-sort-within-sections = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

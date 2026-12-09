@@ -1,0 +1,23 @@
+# Entornos virtuales
+env/
+venv/
+.venv/
+env_*/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Registro del servicio: se genera en cada ejecucion
+logs/*.log
+
+# Configuracion local con credenciales
+.env
+
+# Cache de herramientas
+.pytest_cache/
+.ruff_cache/
+
+# El modelo SI se versiona (8.5 MB): es lo que hace que el servicio
+# funcione con un clon y un `pip install`, sin pasos manuales.
