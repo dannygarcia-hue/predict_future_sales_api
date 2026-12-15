@@ -10,7 +10,7 @@ releer el PDF.
 
 | Inciso | Qué pide | Dónde se cumple | Estado |
 |---|---|---|---|
-| 1.a | Repo independiente en GitHub con `.gitignore` | este repositorio; `.gitignore` excluye entorno, logs, caché y `.env` | **hecho** en local; falta publicar el remoto |
+| 1.a | Repo independiente en GitHub con `.gitignore` | este repositorio; `.gitignore` excluye entorno, logs, caché y `.env` | **hecho**; publicado el 2026-12-07 |
 | 1.b | Entorno y `requirements.txt` con versiones fijas que coincidan con el entrenamiento | `requirements.txt`: scikit-learn 1.9.1, pandas 3.1.1, numpy 2.4.6, joblib 1.6.0 | **hecho** |
 | 1.c | FastAPI + Uvicorn + Pydantic; pipeline cargado **una sola vez**; Swagger en `/docs` | `app/main.py:ciclo_de_vida` carga en el arranque (0.8 s) | **hecho** |
 | 1.d | Los tres endpoints | `app/rutas/salud.py` y `app/rutas/predicciones.py` | **hecho** |
